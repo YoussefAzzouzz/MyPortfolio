@@ -21,8 +21,8 @@ export class PortfolioService {
             {
                 id: 1,
                 title: 'Stage Ingénieur logiciel - Automatisation des Tests Fonctionnels',
-                company: 'Varmeg',
-                location: 'Varmeg',
+                company: 'Vermeg',
+                location: 'Vermeg',
                 startDate: '06/2025',
                 endDate: '08/2025',
                 description: 'Contribution au développement d\'une solution d\'automatisation avancée des tests fonctionnels en boîte noire.',
@@ -36,8 +36,8 @@ export class PortfolioService {
             {
                 id: 2,
                 title: 'Stage Développeur Full Stack - Plateforme Q&A Collaborative',
-                company: 'Varmeg',
-                location: 'Varmeg',
+                company: 'Vermeg',
+                location: 'Vermeg',
                 startDate: '06/2023',
                 endDate: '08/2023',
                 description: 'Contribution au développement d\'une plateforme collaborative de questions-réponses inspirée de StackOverflow.',
@@ -50,8 +50,8 @@ export class PortfolioService {
             {
                 id: 3,
                 title: 'Stage Développeur - Gestion de Produits VAS',
-                company: 'Daredoo',
-                location: 'Daredoo',
+                company: 'Ooredoo',
+                location: 'Ooredoo',
                 startDate: '06/2022',
                 endDate: '08/2022',
                 description: 'Développement d\'une application de gestion des produits VAS (Value Added Services).',
